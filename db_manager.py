@@ -35,7 +35,10 @@ def setup_database():
         ('Tokenization', 'The process of breaking down text into smaller units (tokens).'),
         ('Embeddings', 'Numerical representations of words/tokens in a high-dimensional space.'),
         ('Attention', 'A mechanism that allows the model to weigh the importance of different tokens in a sequence.'),
-        ('Next-Token Prediction', 'The core task of an LLM: guessing what comes next.')
+        ('Next-Token Prediction', 'The core task of an LLM: guessing what comes next.'),
+        ('KV Cache', 'A memory optimization that stores previously computed keys and values to speed up generation.'),
+        ('RoPE', 'Rotary Positional Embeddings, a way to help the model understand the order of tokens.'),
+        ('Temperature', 'A parameter that controls the randomness of the output (0 is deterministic, 1+ is creative).')
     ]
     
     try:
